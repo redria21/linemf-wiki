@@ -1,0 +1,11 @@
+{
+  "name": "linemf-wiki-tools",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scrape": "node tools/scraper.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

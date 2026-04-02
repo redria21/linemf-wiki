@@ -1,0 +1,17 @@
+{
+  "siteName": "LINEモンスターファーム攻略wiki",
+  "siteColor": "#e8420a",
+  "navigation": [
+    { "id": "monster",  "label": "モンスター一覧", "short": "モンスター", "icon": "🐉", "desc": "血統別・評価ランキング", "file": "pages/monster.html" },
+    { "id": "card",     "label": "アシストカード", "short": "カード",     "icon": "🃏", "desc": "タイプ別評価・おすすめ",  "file": "pages/card.html" },
+    { "id": "training", "label": "育成方法",       "short": "育成",       "icon": "⚔️", "desc": "高総合力を目指す育て方", "file": "pages/training.html" },
+    { "id": "event",    "label": "イベント攻略",   "short": "イベント",   "icon": "🎪", "desc": "開催中・過去イベント",   "file": "pages/event.html" },
+    { "id": "reroll",   "label": "リセマラ",       "short": "リセマラ",   "icon": "🎯", "desc": "当たり・効率的な方法",   "file": "pages/reroll.html" },
+    { "id": "beginner", "label": "初心者ガイド",   "short": "初心者",     "icon": "📖", "desc": "始め方・序盤の進め方",   "file": "pages/beginner.html" },
+    { "id": "tools",    "label": "便利ツール",     "short": "ツール",     "icon": "🔧", "desc": "育成計算・選択肢チェック", "file": "pages/tools.html" }
+  ],
+  "tools": [
+    { "label": "伝授相性計算ツール", "file": "pages/tools.html#compatibility" },
+    { "label": "イベント選択肢チェッカー", "file": "pages/tools.html#checker" }
+  ]
+}
